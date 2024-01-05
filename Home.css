@@ -6,15 +6,10 @@ body{
      height: 100vh;
       background-image: url(image.png);
        background-size: 100vw 100vh;
-      height: 100vh;
-      width: 100vw;
-      
 }
 *{
     box-sizing: border-box;
 }
-
-
 .main form{
     margin:0;
     background-color: #5b5b5b;
@@ -41,10 +36,8 @@ body{
     background-repeat: no-repeat;
     background-size: 15px 15px;
     background-position: 2px;
-    
     width: 50%;
     margin-left: 25%;
-    
     float: left;
 }
 .main input::placeholder{
@@ -56,10 +49,6 @@ body{
     background-image:none;
     outline: none;
     width: 100%;
-    margin-left:0;
-    .main a{
-        visibility: hidden;
-    }
 }
 
 .footer{
@@ -83,16 +72,13 @@ body{
     font-family: Gere;
     width:20%;
     background-color: #5b5b5b;
-    padding-top:2vh;
-    padding-bottom: 2vh;
-    
+    padding: 2vh 0;
     margin: 0;
     float: left;
 }
 
 .main a:hover{
     background-color:#4b4b4b;
-
 }
 svg{
     vertical-align: text-bottom;
@@ -105,7 +91,6 @@ svg{
     text-align: center;
     font-family: Gere;
     padding:1.5vh 1vw;
-    
     text-decoration:none;
     box-shadow: 0px 8px #4b4b4b;
 }
@@ -116,8 +101,7 @@ svg{
     float:right;
     margin-top: 23vh;
     margin-right: 2vw;
-    height: 20vh;
-    
+    height: 20vh;  
 }
 .lorem{
    border-left: 3px solid #fff;
@@ -138,17 +122,10 @@ svg{
 font-family: Gere;
 color:#fff;
 padding-top: 2vh;
-
 margin:0;
 padding-left:5vw;
 text-align: center;
-
-
-
 }
-
-
-
 
 ::selection{
     background-color: #4aed75;
